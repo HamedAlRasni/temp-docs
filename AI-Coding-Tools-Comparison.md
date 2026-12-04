@@ -9,6 +9,24 @@
 | [DeepSeek API](https://api-docs.deepseek.com/quick_start/pricing/) | حسب الاستهلاك | الدفع مقابل التوكن |
 | [GitHub Copilot](https://github.com/features/copilot/plans) | $10 | اشتراك شهري |
 
+
+أضف هذا الجدول إلى ملف Markdown
+### Cost Per 1 Million Tokens
+
+| Platform | Model | Input (1M) | Output (1M) |
+|---|---|---:|---:|
+| Z.ai | GLM-5.4 | $1.40 | $4.40 |
+| Kimi | K3.1 Pro | $2.00 | $10.00 |
+| DeepSeek | V4 Pro | $0.66–$1.32 | $1.98–$3.96 |
+| GitHub Copilot | Multiple Models | N/A | N/A |
+
+**Notes:**
+- الأسعار بالدولار الأمريكي لكل مليون Token.
+- DeepSeek يختلف سعره حسب أوقات الذروة.
+- Kimi Code يعتمد على الاشتراك والحصة، والأسعار أعلاه تخص API وليس الاشتراك.
+- GitHub Copilot يعتمد على AI Credits وليس تسعيراً مباشراً لكل مليون Token. [Overview - Z.AI DEVELOPER DOCUMENT](https://docs.z.ai/guides/overview/pricing)
+
+---
 تفصيل إضافي:
 - Z.ai Pro: حوالي $80.
 - Kimi Pro: حوالي $39.
